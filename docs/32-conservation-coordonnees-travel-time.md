@@ -134,7 +134,7 @@ J=\left|\det D\chi\right|=v(\eta_1)>0,
 \qquad
 u\cdot\nabla\tau=1.
 \]
-Thus it is a regular global chart on the shear domain whenever \(v\) is smooth and strictly positive there. Its anchor is a line (or, in three dimensions, a plane), not the individual source point \(A\). This construction is a separate, exact alternative; it does not rescue the point-anchored projected formula, establish that the historical model used this chart, or prove conservation without the balance and boundary hypotheses in sections 3–4.
+Thus, if \(v\in C^1(Y)\) and \(v>0\) on an interval \(Y\), this is a regular global chart from \(\mathbb R\times Y\times\mathbb R\) onto the full strip \(\mathbb R\times Y\times\mathbb R\). On a restricted physical domain, the chart applies only on a coordinate patch whose image is that domain; boundary truncation must be carried through the flux balance. Its anchor is a line (or, in three dimensions, a plane), not the individual source point \(A\). This construction is a separate, exact alternative; it does not rescue the point-anchored projected formula, establish that the historical model used this chart, or prove conservation without the balance and boundary hypotheses in sections 3–4.
 
 The distinction was derived in the later shear-geometry analysis tracked from [issue #506](https://github.com/JM-Brun/J-DriftX/issues/506). The finite-section diffusion example cited above is a separate result: existence of this chart does not eliminate lateral diffusive flux through a truncated coordinate patch.
 
