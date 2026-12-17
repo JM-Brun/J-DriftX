@@ -1,5 +1,19 @@
 # Security rules for AI coding agents
 
+## Context loading and scientific navigation
+
+Use progressive, question-scoped context. Do not read the entire bibliography, all raw sources, every theory page, or all historical notes for a focused change.
+
+1. Start with the requested scientific or engineering question. Use the root [README](README.md) for orientation; use the [scientific articulation map](https://jm-brun.github.io/J-DriftX/projet/carte-articulation.html) when the relationship between model components is unclear.
+2. For a scientific claim, load the specific hypothesis or model page, the relevant primary source record(s), and the code/tests that implement or test that claim. Do not infer validation from a bibliography entry or conceptual diagram.
+3. For mathematical changes, inspect the owning formulation, assumptions, units, boundary conditions and relevant tests. Load the historical Drift-X material only when reconstructing or comparing the legacy model.
+4. For implementation changes, follow the relevant module and its tests; do not load unrelated research dossiers or all model documentation.
+5. For project status and next actions, use the owning GitHub issue/PR. The private coordination repository owns detailed operational roadmaps and adversarial planning; do not reproduce those plans here.
+6. Reuse existing source reviews and audits. Reopen an old finding only when a current check confirms it remains relevant or a new question requires it.
+7. Stop loading context once the hypothesis, assumptions, canonical owner, implementation path and required evidence are clear.
+
+Preserve the distinction between historical results, reconstructed results, mathematical derivations, numerical experiments and independently validated performance. Do not create a parallel bibliography, task register, roadmap or audit framework.
+
 ## Secrets and credentials
 - Never hardcode passwords, API keys, access tokens, private keys, connection strings, or other credentials in source code, documentation, examples, tests, logs, or commit messages.
 - Never print, copy, summarize, or expose secret values. Refer to the file or variable name only.
