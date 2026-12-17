@@ -2,6 +2,8 @@
 
 > Point de reprise : **2026-11-01**. Périmètre : audit scientifique et reproductible du jeu DIFLU pour J-DriftX. Décision : poursuivre l'audit ; **ne pas lancer de benchmark** à ce stade.
 
+> **Statut documentaire — historique, non opérationnel.** Ce point de reprise décrit l'état vérifié au 1er novembre 2026. Les états de PR, de branches, les commandes de nettoyage et l'ordre des prochaines tâches ne constituent pas le backlog courant et doivent être revérifiés avant toute action. Les résultats scientifiques, limites, sources et éléments de traçabilité restent consultables comme preuve historique. Pour le statut et les prochaines actions actuels, se référer aux issues propriétaires et aux documents canoniques indiqués dans [la gouvernance documentaire](52-gouvernance-documentaire.md).
+
 Ce document sépare résultats vérifiés, inférences et questions ouvertes. Les chiffres ci-dessous concernent les trois fichiers compacts versionnés dans `tests/fixtures/diflu/source/`, sauf indication contraire.
 
 ## 1. Résultats établis
