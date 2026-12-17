@@ -59,6 +59,7 @@ Le numéro 50 est désormais attribué à `50-protocole-oracle-couts-baseline-un
 | `60-audit-parcours-lecteur-navigation-2026-11-02.md` | Audit du parcours lecteur et de la navigation du site : cinq entrées de premier niveau, parcours recommandés, statuts de preuve non confondus |
 | `60-protocole-falsification-s0-s3.md` | Protocole de falsification S0–S3 : hypothèse falsifiable, nomenclature des temps comparés, scénarios S0–S3, métriques et pré-enregistrement des seuils |
 | `20-audit-technique-jeux-donnees.md` | Audit technique des jeux de données (ERIES, DIFLU, DATEM, ETEX) |
+| `diflu-next-session-handoff.md` | Passation DIFLU du 01/11/2026 — **historique, non opérationnelle** ; résultats et limites conservés, tâches/branches/PR à ne pas traiter comme état courant |
 | `diflu-observable-evaluation-protocol.md` | Observable candidat ATC, corrections expérimentales, unité d'observation et garde-fous d'évaluation DIFLU ; protocole non validé tant que l'audit sémantique n'est pas clos |
 | `diflu-reproducible-audit.md` | Procédure de récupération des originaux, vérification d'intégrité, staging du corpus compact et audit hors ligne DIFLU |
 | `22-audit-package-code.md` | Audit du package au regard de la charte qualité |
