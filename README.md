@@ -4,6 +4,10 @@
 
 J-DriftX étudie l'hypothèse qu'une représentation fondée sur des solutions de similitude et des temps de transport dirigés puisse permettre d'évaluer certains problèmes de dispersion à moindre coût, sans résoudre directement une EDP ni construire un maillage. La validité mathématique, le gain prédictif, le coût total et l'utilité applicative de cette approche **ne sont pas encore établis**. La calibration par assimilation de données, l'évaluation ponctuelle et l'identification de source restent des pistes conditionnelles, non des capacités validées.
 
+## Place dans l'écosystème
+
+J-DriftX est le dépôt propriétaire de cette recherche : hypothèses, modèles mathématiques et physiques, implémentation, tests, sources et résultats reproductibles. Il ne constitue ni un outil opérationnel de prévision validé, ni un projet éditorial, ni une base générale de connaissances. Les analyses de contexte sociétal peuvent relever de [Society Lab](https://github.com/JM-Brun/society-lab) ; une présentation pédagogique peut être proposée à [Knowledge Stories](https://github.com/JM-Brun/knowledge-stories), sans transférer automatiquement les conclusions ni leur statut scientifique. Le dépôt public reste autonome.
+
 Le projet historique est un **socle à reconstruire et à auditer, pas un carcan** : ses idées originales doivent être préservées et testées, ses erreurs éventuelles explicitement consignées puis corrigées dans la reconstruction, et les méthodes récentes intégrées si elles apportent un gain vérifiable. Le cas historique pesticides/viticulture est un point de référence ; l'élargissement à d'autres pollutions industrielles, urbaines, chimiques ou radiologiques ou nucléaires est une direction de recherche, sous réserve de modèles physiques et validations adaptés. Voir la [stratégie de reprise et d'élargissement](docs/44-strategie-reprise-et-elargissement-scientifique.md).
 
 ![Schéma conceptuel historique : panache dans une représentation de temps de transport.](site/images/panache-travel-time.svg)
