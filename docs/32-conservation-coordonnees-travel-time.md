@@ -119,6 +119,25 @@ d_A(x,y)=\frac{x-x_A}{v(y_A)},
 \]
 For non-constant \(v\), the last expression is not identically one. Therefore this projected cost cannot simply be substituted for a global travel-time coordinate in (3)–(5).
 
+**Important qualification — an exact chart nevertheless exists for this shear geometry.** The failure above is specific to the *point-anchored projected cost*; it is not a non-existence result for travel-time coordinates in shear flow. If the reference is the entire upstream line \(x=x_A\), define
+\[
+\tau(x,y)=\frac{x-x_A}{v(y)},\qquad \eta_1=y,\qquad \eta_2=z.
+\]
+The inverse map is
+\[
+\chi(\tau,\eta_1,\eta_2)
+=\bigl(x_A+\tau v(\eta_1),\;\eta_1,\;\eta_2\bigr),
+\]
+with
+\[
+J=\left|\det D\chi\right|=v(\eta_1)>0,
+\qquad
+u\cdot\nabla\tau=1.
+\]
+Thus, if \(v\in C^1(Y)\) and \(v>0\) on an interval \(Y\), this is a regular global chart from \(\mathbb R\times Y\times\mathbb R\) onto the full strip \(\mathbb R\times Y\times\mathbb R\). On a restricted physical domain, the chart applies only on a coordinate patch whose image is that domain; boundary truncation must be carried through the flux balance. Its anchor is a line (or, in three dimensions, a plane), not the individual source point \(A\). This construction is a separate, exact alternative; it does not rescue the point-anchored projected formula, establish that the historical model used this chart, or prove conservation without the balance and boundary hypotheses in sections 3–4.
+
+The distinction was derived in the later shear-geometry analysis tracked from [issue #506](https://github.com/JM-Brun/J-DriftX/issues/506). The finite-section diffusion example cited above is a separate result: existence of this chart does not eliminate lateral diffusive flux through a truncated coordinate patch.
+
 The analytical regression test for this example is documented in [the shear-counterexample test note](33-test-contre-exemple-cisaillement.md). The dimensional consequences of the audited 2008/2009 formulas are covered separately, under explicit conventional-unit assumptions, in [the documentary dimensional audit tests](../tests/test_documentary_dimensional_audit.py). It checks the closed-form projected cost, the non-unit transport residual for a non-constant profile, and the uniform-flow control case. The test is deliberately independent of a numerical solver; it freezes this mathematical counterexample rather than validating the full historical model.
 
 ## 6. Provisional publisher-text equations and dimensional audit (source identity unresolved)
